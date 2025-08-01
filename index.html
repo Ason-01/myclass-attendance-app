@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Attendance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <h1>Daily Attendance</h1>
+
+        <!-- Section to Start Attendance -->
+        <div id="start-section">
+            <input type="text" id="roll-number-input" placeholder="Enter Roll Number to Start">
+            <button id="start-btn">Start Attendance</button>
+        </div>
+
+        <!-- Attendance Marking Section -->
+        <div id="attendance-section" class="hidden">
+            <div id="student-info">
+                <p>Roll Number: <span id="student-roll"></span></p>
+                <p>Name: <span id="student-name"></span></p>
+            </div>
+            <div class="attendance-buttons">
+                <button id="present-btn">Present</button>
+                <button id="absent-btn">Absent</button>
+            </div>
+        </div>
+
+        <!-- Monthly Stats Section -->
+        <div id="stats-section">
+            <h2>Monthly Statistics</h2>
+            <input type="text" id="search-roll-input" placeholder="Enter Roll Number">
+            <button id="search-stats-btn">Get Stats</button>
+            <div id="stats-result"></div>
+        </div>
+    </div>
+<!-- Add these before your script.js file -->
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

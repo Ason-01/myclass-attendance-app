@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.app-container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 400px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+input[type="text"] {
+    width: calc(100% - 22px);
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+#start-btn, #search-stats-btn {
+    background-color: #007BFF;
+}
+
+.attendance-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+#present-btn {
+    background-color: #28a745;
+}
+
+#absent-btn {
+    background-color: #dc3545;
+}
+
+.hidden {
+    display: none;
+}
+
+#student-info {
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+#stats-result {
+    margin-top: 15px;
+}
